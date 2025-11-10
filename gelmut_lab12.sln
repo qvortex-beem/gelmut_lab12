@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gelmut_lab12", "gelmut_lab12\gelmut_lab12.csproj", "{5E02E265-0017-4F30-A2CE-513E5F23401C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculator", "Calculator\Calculator.csproj", "{5E253DF6-48E6-4B48-9513-EC6A27C74B75}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5E02E265-0017-4F30-A2CE-513E5F23401C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E02E265-0017-4F30-A2CE-513E5F23401C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E02E265-0017-4F30-A2CE-513E5F23401C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E02E265-0017-4F30-A2CE-513E5F23401C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E253DF6-48E6-4B48-9513-EC6A27C74B75}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E253DF6-48E6-4B48-9513-EC6A27C74B75}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E253DF6-48E6-4B48-9513-EC6A27C74B75}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E253DF6-48E6-4B48-9513-EC6A27C74B75}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CEB3E921-3F80-49CC-AE19-2EA1071627A5}
+	EndGlobalSection
+EndGlobal
